@@ -1,6 +1,8 @@
-# Messager
+# Ninho
 
-App Android simples de mensagens entre dois (ou mais) celulares da família.
+*(antes chamado Messager)*
+
+O mensageiro da família: app Android simples de mensagens entre dois (ou mais) celulares da família.
 Funciona só com Wi‑Fi (não precisa de chip), **não precisa de conta Google
 nem de WhatsApp** e avisa com **som e vibração** quando chega mensagem e o
 app não está aberto na tela.
@@ -14,7 +16,7 @@ app não está aberto na tela.
   não consegue ler o conteúdo.
 - Um serviço em segundo plano mantém a conexão aberta, por isso o aviso chega
   na hora mesmo com a tela apagada. Aparece uma notificação fixa discreta
-  "Messager pronto para receber" — é ela que mantém o app vivo.
+  "Ninho pronto para receber" — é ela que mantém o app vivo.
 - Se um celular ficar sem internet, ao voltar ele recebe o que chegou nas
   últimas ~12 horas.
 - Botão **🔔 Chamar**: faz o outro celular tocar e vibrar forte, para chamar atenção.
@@ -23,7 +25,7 @@ app não está aberto na tela.
 ## Instalar
 
 1. No celular, abra a página **Releases** deste repositório no GitHub e baixe o
-   arquivo `Messager.apk` (também fica em *Actions → último build → Artifacts*).
+   arquivo `Ninho.apk` (também fica em *Actions → último build → Artifacts*).
 2. Abra o arquivo. O Android vai pedir para **permitir instalar apps desta fonte**
    (Chrome/Arquivos) — permita e instale.
 3. Faça o mesmo no outro celular.
@@ -40,11 +42,11 @@ app não está aberto na tela.
 ### Dicas para não perder avisos
 
 - Samsung: *Configurações → Bateria → Limites de uso em segundo plano* →
-  coloque o Messager em **Apps que nunca suspendem**.
+  coloque o Ninho em **Apps que nunca suspendem**.
 - Xiaomi/Redmi: nas informações do app, ative **Início automático** e em
   *Economia de bateria* escolha **Sem restrições**.
-- Motorola/outros: *Configurações → Apps → Messager → Bateria* → **Sem restrição**.
-- Para mudar o som/vibração: *Configurações → Apps → Messager → Notificações*
+- Motorola/outros: *Configurações → Apps → Ninho → Bateria* → **Sem restrição**.
+- Para mudar o som/vibração: *Configurações → Apps → Ninho → Notificações*
   (canais "Mensagens" e "Chamadas de atenção").
 - No celular do filho, deixe o Wi‑Fi ligado com a tela apagada
   (normalmente já é o padrão).

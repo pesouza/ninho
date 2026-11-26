@@ -92,7 +92,7 @@ class ChatActivity : Activity() {
     }
 
     private fun updateTitle() {
-        findViewById<TextView>(R.id.title).text = "Messager · ${Prefs(this).name}"
+        findViewById<TextView>(R.id.title).text = "Ninho · ${Prefs(this).name}"
     }
 
     private fun sendText() {

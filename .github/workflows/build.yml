@@ -24,12 +24,12 @@ jobs:
         run: |
           chmod +x gradlew
           ./gradlew --no-daemon assembleRelease
-          cp app/build/outputs/apk/release/app-release.apk Messager.apk
+          cp app/build/outputs/apk/release/app-release.apk Ninho.apk
 
       - uses: actions/upload-artifact@v4
         with:
-          name: Messager-apk
-          path: Messager.apk
+          name: Ninho-apk
+          path: Ninho.apk
 
       - name: Publicar na página de Releases
         env:
@@ -37,8 +37,8 @@ jobs:
         run: |
           TAG="apk-${GITHUB_REF_NAME//\//-}"
           gh release delete "$TAG" --yes --cleanup-tag || true
-          gh release create "$TAG" Messager.apk \
+          gh release create "$TAG" Ninho.apk \
             --target "$GITHUB_SHA" \
-            --title "Messager (${GITHUB_REF_NAME})" \
-            --notes "APK gerado automaticamente a partir de ${GITHUB_SHA::7}. Baixe o arquivo Messager.apk no celular e instale." \
+            --title "Ninho (${GITHUB_REF_NAME})" \
+            --notes "APK gerado automaticamente a partir de ${GITHUB_SHA::7}. Baixe o arquivo Ninho.apk no celular e instale." \
             --prerelease

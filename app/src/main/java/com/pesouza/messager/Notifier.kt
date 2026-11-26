@@ -66,7 +66,7 @@ object Notifier {
     fun serviceNotification(context: Context, status: String): Notification =
         Notification.Builder(context, App.CH_SERVICE)
             .setSmallIcon(R.drawable.ic_notify)
-            .setContentTitle("Messager pronto para receber")
+            .setContentTitle("Ninho pronto para receber")
             .setContentText(status)
             .setContentIntent(openChat(context))
             .setOngoing(true)
